@@ -1,0 +1,20 @@
+/* ---- Responsive ---- */
+@media (max-width:980px){
+    .grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:720px){
+    .catalog{padding:64px 22px 80px}
+    .catalog__head{flex-direction:column;align-items:flex-start;gap:18px;margin-bottom:38px}
+    .catalog__note{padding-bottom:0}
+    .grid{grid-template-columns:repeat(2,1fr);gap:20px 16px}
+}
+@media (max-width:425px){
+    .grid{grid-template-columns:1fr;gap:16px 12px}
+    .card__body{padding:14px}
+    .card__foot{flex-direction:column;align-items:stretch}
+    .btn{text-align:center}
+}
+
+@media (prefers-reduced-motion:reduce){
+    *{transition:none!important}
+}
